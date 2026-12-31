@@ -1,0 +1,44 @@
+name: Export Offers JSON Feed
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/offers.ts"
+      - "scripts/export-offers-json.mjs"
+      - ".github/workflows/export-offers-json.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: offers-json-export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate and validate JSON feed
+        run: node --experimental-strip-types scripts/export-offers-json.mjs
+
+      - name: Commit feed when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/offers.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh structured offers JSON feed"
+            git push
+          else
+            echo "JSON feed is already up to date."
+          fi
