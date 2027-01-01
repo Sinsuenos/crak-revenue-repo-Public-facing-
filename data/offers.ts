@@ -618,6 +618,17 @@ export const offers: Offer[] = [
     imageUrl: '/banners/gay-dating-smartlink.png'
   },
   {
+    slug: 'manfinder',
+    title: 'ManFinder',
+    category: 'Gay',
+    description: 'A gay dating destination for men seeking casual encounters, conversation and real connections.',
+    affiliateUrl: 'https://t.datsk9.com/413627/6488?aff_sub=Cantina+&source=X&aff_sub5=SF_006OG000004lmDN',
+    countries: [],
+    caption: 'Men Seeking Men',
+    captionEs: 'Hombres que buscan hombres',
+    imageUrl: 'https://raw.githubusercontent.com/Sinsuenos/CANTINA-VIRTUAL/main/public/gay-offer.webp'
+  },
+  {
     slug: 'gay-bloom',
     title: 'Gay Bloom',
     category: 'Gay',
