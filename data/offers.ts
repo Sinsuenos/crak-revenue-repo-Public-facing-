@@ -813,7 +813,7 @@ export const offers: Offer[] = [
     countries: [],
     caption: 'A More Immersive AI Companion',
     captionEs: 'Una Experiencia de Compañía IA Más Inmersiva',
-    imageUrl: '/banners/nectar-ai.png'
+    imageUrl: '/banners/nectar-ai.jpg'
   },
 
   // ── Unique Offers ──────────────────────────────────────────────
