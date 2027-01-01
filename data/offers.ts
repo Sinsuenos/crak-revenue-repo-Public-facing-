@@ -826,7 +826,7 @@ export const offers: Offer[] = [
     countries: [],
     caption: 'Cinematic Erotic Storytelling',
     captionEs: 'Historias Eróticas Cinematográficas',
-    imageUrl: 'https://raw.githubusercontent.com/Sinsuenos/CANTINA-VIRTUAL/main/-DPR-300X250-ELLIE-NOVA-B.jpg'
+    imageUrl: 'https://raw.githubusercontent.com/Sinsuenos/crak-revenue-repo-Public-facing-/main/-DPR-300X250-ELLIE-NOVA-B.jpg'
   },
   {
     slug: 'xgamehub',
