@@ -818,6 +818,17 @@ export const offers: Offer[] = [
 
   // ── Unique Offers ──────────────────────────────────────────────
   {
+    slug: 'deeper',
+    title: 'DEEPER',
+    category: 'Unique Offers',
+    description: 'Cinematic erotic storytelling with bold narratives, psychological tension and immersive, director-led productions. Explore a curated world of adult stories where atmosphere, performance and visual craft drive the experience.',
+    affiliateUrl: 'https://t.othsk5.com/413627/10384/0?aff_sub=Cantina+&source=X&po=6532&aff_sub5=SF_006OG000004lmDN',
+    countries: [],
+    caption: 'Cinematic Erotic Storytelling',
+    captionEs: 'Historias Eróticas Cinematográficas',
+    imageUrl: 'https://raw.githubusercontent.com/Sinsuenos/CANTINA-VIRTUAL/main/-DPR-300X250-ELLIE-NOVA-B.jpg'
+  },
+  {
     slug: 'xgamehub',
     title: 'XGameHub',
     category: 'Unique Offers',
