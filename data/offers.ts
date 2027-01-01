@@ -894,4 +894,15 @@ export const offers: Offer[] = [
     captionEs: 'Serie Original Adult Time',
     imageUrl: '/banners/oopsie.png'
   },
+  {
+    slug: 'transdate-6497',
+    title: 'TransDate',
+    category: 'Transgender',
+    description: 'An inclusive dating destination for adults seeking connection and community.',
+    affiliateUrl: 'https://t.datsk9.com/413627/6497?aff_sub=Cantina+&source=X&aff_sub5=SF_006OG000004lmDN',
+    countries: [],
+    caption: 'TransDate — Inclusive Dating',
+    captionEs: 'TransDate — Citas Inclusivas',
+    imageUrl: '/banners/trans-smartlink.png'
+  },
 ];
