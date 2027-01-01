@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T17:50:20.733Z",
+  "generatedAt": "2027-01-01T18:28:17.777Z",
   "offers": [
     {
       "slug": "vicky-milan",
@@ -842,7 +842,7 @@
       "countries": [],
       "caption": "Men Seeking Men",
       "captionEs": "Hombres que buscan hombres",
-      "imageUrl": "https://raw.githubusercontent.com/Sinsuenos/CANTINA-VIRTUAL/main/public/gay-offer.webp"
+      "imageUrl": "/banners/gay-dating-smartlink.png"
     },
     {
       "slug": "gay-bloom",
