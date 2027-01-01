@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T05:28:57.724Z",
+  "generatedAt": "2027-01-01T05:38:00.819Z",
   "offers": [
     {
       "slug": "vicky-milan",
@@ -1042,7 +1042,7 @@
       "countries": [],
       "caption": "A More Immersive AI Companion",
       "captionEs": "Una Experiencia de Compañía IA Más Inmersiva",
-      "imageUrl": "/banners/nectar-ai.png"
+      "imageUrl": "/banners/nectar-ai.jpg"
     },
     {
       "slug": "xgamehub",
