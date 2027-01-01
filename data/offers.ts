@@ -803,6 +803,19 @@ export const offers: Offer[] = [
     imageUrl: '/banners/sweepsex-trans.png'
   },
 
+  // ── Nectar AI companion ───────────────────────────────────────
+  {
+    slug: 'nectar-ai',
+    title: 'Nectar AI',
+    category: 'AI Companions',
+    description: 'Custom AI companions for immersive roleplay, voice, image and video creation, with memory features for key details.',
+    affiliateUrl: 'https://t.vlmai-5.com/413627/8393?aff_sub=Cantina++&source=X&aff_sub5=SF_006OG000004lmDN',
+    countries: [],
+    caption: 'A More Immersive AI Companion',
+    captionEs: 'Una Experiencia de Compañía IA Más Inmersiva',
+    imageUrl: '/banners/nectar-ai.png'
+  },
+
   // ── Unique Offers ──────────────────────────────────────────────
   {
     slug: 'xgamehub',
