@@ -626,7 +626,7 @@ export const offers: Offer[] = [
     countries: [],
     caption: 'Men Seeking Men',
     captionEs: 'Hombres que buscan hombres',
-    imageUrl: 'https://raw.githubusercontent.com/Sinsuenos/CANTINA-VIRTUAL/main/public/gay-offer.webp'
+    imageUrl: '/banners/gay-dating-smartlink.png'
   },
   {
     slug: 'gay-bloom',
