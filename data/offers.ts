@@ -808,7 +808,7 @@ export const offers: Offer[] = [
     slug: 'nectar-ai',
     title: 'Nectar AI',
     category: 'AI Companions',
-    description: 'Build custom AI companions and interactive stories across text, voice, images, multi-panel comics and short cinematic episodes. Create characters, group scenarios and visual-novel or RPG-style chats; memory depth and advanced tools depend on plan.',
+    description: 'Build custom AI companions and interactive stories across text, voice, images, multi-panel comics and short cinematic episodes. Create characters, group scenarios and visual-novel or RPG-style chats; memory depth and advanced tools depend on plan. Turn a conversation into a story you can hear, see and shape.',
     affiliateUrl: 'https://t.vlmai-5.com/413627/8393?aff_sub=Cantina++&source=X&aff_sub5=SF_006OG000004lmDN',
     countries: [],
     caption: 'A More Immersive AI Companion',
